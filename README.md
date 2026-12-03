@@ -80,4 +80,4 @@ The dataset is fully synthetic: no real customer data is used, and all names are
 ## About me
 
 **Preetha Sekar** – Junior Data Analyst, Sydney | Excel · SQL · Power BI · Python
-[LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE) · Open to junior and graduate data analyst roles in retail and financial services.
+[LinkedIn](https://www.linkedin.com/in/preethasekar) · Open to junior and graduate data analyst roles in retail and financial services.
